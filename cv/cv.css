@@ -1,0 +1,476 @@
+/* ==========================================================================
+   MAK Ngo Nam (Samuel) — Curriculum Vitae
+   Print-first, black on white, A4. Web fonts are shared with the main site.
+   ========================================================================== */
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/cormorant-garamond-latin-normal.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("../assets/fonts/cormorant-garamond-latin-italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 300 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Manrope";
+  src: url("../assets/fonts/manrope-latin-variable.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 300 800;
+  font-display: swap;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+:root {
+  --ink: #000000;
+  --muted: #3e3e3e;
+  --rule: #bdbdbd;
+  --rule-soft: #dcdcdc;
+  --serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --sans: "Manrope", "Segoe UI", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #e8e8e8;
+  font-family: var(--sans);
+  font-size: 9.8pt;
+  font-weight: 400;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+strong {
+  font-weight: 700;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  width: 210mm;
+  min-height: 296mm;
+  margin: 0 auto;
+  padding: 14mm 17mm 11mm;
+  background: #ffffff;
+}
+
+@media screen {
+  body {
+    padding: 26px 16px;
+  }
+
+  .page {
+    min-height: 297mm;
+    box-shadow:
+      0 0 0 1px rgba(0, 0, 0, 0.08),
+      0 22px 60px rgba(0, 0, 0, 0.16);
+  }
+}
+
+/* ----------------------------- Header ----------------------------- */
+.cv-header {
+  padding-bottom: 4.2mm;
+  border-bottom: 1.4pt solid var(--ink);
+}
+
+.cv-topline {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6mm;
+  margin-bottom: 2mm;
+}
+
+.cv-kicker {
+  font-size: 7.1pt;
+  font-weight: 800;
+  line-height: 1.5;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.cv-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1.8mm;
+  font-size: 8.3pt;
+  font-weight: 600;
+  line-height: 1.55;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.cv-contact a {
+  padding-bottom: 0.15mm;
+  border-bottom: 0.5pt solid #8a8a8a;
+}
+
+.cv-contact__sep {
+  font-weight: 400;
+  color: #555555;
+}
+
+.cv-name {
+  margin-top: 1.2mm;
+  font-family: var(--serif);
+  font-size: 33pt;
+  font-weight: 600;
+  line-height: 0.92;
+  letter-spacing: -0.012em;
+}
+
+.cv-name em {
+  font-size: 0.86em;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.cv-subtitle {
+  margin-top: 2.4mm;
+  font-size: 9.4pt;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+/* ----------------------------- Sections ----------------------------- */
+.cv-section {
+  margin-top: 5.4mm;
+}
+
+.cv-entry + .cv-entry {
+  margin-top: 3.2mm;
+}
+
+.cv-section__title {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 5mm;
+  margin-bottom: 2.35mm;
+  padding-bottom: 1.1mm;
+  border-bottom: 0.7pt solid var(--ink);
+  font-family: var(--sans);
+  font-size: 8.8pt;
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: 0.155em;
+  text-transform: uppercase;
+}
+
+.cv-section__meta {
+  flex: none;
+  font-size: 7.3pt;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: 0.055em;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+.cv-entry__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 6mm;
+}
+
+.cv-entry__title {
+  font-size: 10.2pt;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.005em;
+}
+
+.cv-entry__date {
+  flex: none;
+  font-size: 8.8pt;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.cv-degree {
+  margin-top: 0.55mm;
+  font-size: 9.8pt;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.cv-entry__line {
+  margin-top: 0.45mm;
+  font-size: 9.5pt;
+  line-height: 1.5;
+}
+
+.cv-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6mm 6mm;
+  margin-top: 0.75mm;
+  font-size: 9.1pt;
+  line-height: 1.5;
+}
+
+.cv-metrics__label {
+  font-weight: 500;
+}
+
+.cv-entry__sub {
+  margin-top: 0.45mm;
+  font-size: 9.25pt;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.cv-entry__desc {
+  margin-top: 0.75mm;
+  font-size: 9.35pt;
+  line-height: 1.45;
+}
+
+/* ----------------------------- Research interests ----------------------------- */
+.cv-inline-list {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 2.75mm;
+  row-gap: 0.5mm;
+  font-size: 9.8pt;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.cv-inline-list li {
+  display: inline-flex;
+  align-items: center;
+}
+
+.cv-inline-list li + li::before {
+  content: "·";
+  margin-right: 2.3mm;
+  font-weight: 800;
+}
+
+/* ----------------------------- Selected coursework ----------------------------- */
+.cv-course-group {
+  margin: 2.1mm 0 0.9mm;
+  font-size: 7.8pt;
+  font-weight: 800;
+  line-height: 1.4;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.cv-course-group:first-of-type {
+  margin-top: 0.4mm;
+}
+
+.cv-course-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.cv-course {
+  display: grid;
+  grid-template-columns: 21mm minmax(0, 1fr) 23mm 8mm;
+  column-gap: 2.4mm;
+  align-items: baseline;
+  padding: 0.8mm 0;
+  border-top: 0.45pt solid var(--rule-soft);
+}
+
+.cv-course:first-child {
+  border-top-color: var(--rule);
+}
+
+.cv-course__code {
+  font-size: 8.15pt;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.025em;
+  white-space: nowrap;
+}
+
+.cv-course__title {
+  font-size: 9.4pt;
+  font-weight: 500;
+  line-height: 1.38;
+}
+
+.cv-course__term {
+  font-size: 8.35pt;
+  line-height: 1.45;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.cv-course__grade {
+  font-size: 9pt;
+  font-weight: 800;
+  line-height: 1.45;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* ----------------------------- Skills ----------------------------- */
+.cv-skills {
+  display: flex;
+  flex-direction: column;
+  gap: 1.05mm;
+}
+
+.cv-skills__row {
+  display: grid;
+  grid-template-columns: 38mm minmax(0, 1fr);
+  column-gap: 3mm;
+  align-items: baseline;
+  font-size: 9.6pt;
+  line-height: 1.5;
+}
+
+.cv-skills__label {
+  font-weight: 700;
+}
+
+/* ----------------------------- Footer ----------------------------- */
+.cv-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1mm 5mm;
+  margin-top: auto;
+  padding-top: 3mm;
+  border-top: 0.5pt solid #9a9a9a;
+  font-size: 7.3pt;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+/* Small-screen HTML preview only; print layout is fixed to A4. */
+@media screen and (max-width: 860px) {
+  body {
+    padding: 0;
+    background: #ffffff;
+  }
+
+  .page {
+    width: 100%;
+    min-height: auto;
+    padding: 24px 20px;
+    box-shadow: none;
+  }
+
+  .cv-topline,
+  .cv-entry__head {
+    flex-wrap: wrap;
+    gap: 1.2mm 5mm;
+  }
+
+  .cv-contact {
+    justify-content: flex-start;
+    text-align: left;
+    white-space: normal;
+  }
+
+  .cv-name {
+    font-size: 30pt;
+  }
+
+  .cv-course {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "code grade"
+      "title title"
+      "term term";
+    row-gap: 0.1mm;
+    padding: 1.2mm 0;
+  }
+
+  .cv-course__code {
+    grid-area: code;
+  }
+
+  .cv-course__title {
+    grid-area: title;
+  }
+
+  .cv-course__term {
+    grid-area: term;
+  }
+
+  .cv-course__grade {
+    grid-area: grade;
+  }
+
+  .cv-skills__row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .cv-footer {
+    margin-top: 10mm;
+    padding-top: 3mm;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+
+  .page {
+    margin: 0;
+    box-shadow: none;
+  }
+
+  .cv-section,
+  .cv-entry,
+  .cv-course {
+    break-inside: avoid;
+  }
+}

@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MAK Ngo Nam (Samuel) · HKUST Undergraduate</title>
+  <meta name="description" content="Personal academic website of MAK Ngo Nam (Samuel), an undergraduate at The Hong Kong University of Science and Technology, interested in cryptography, algorithm design, and machine learning.">
+  <meta name="theme-color" content="#fbf7f9">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="MAK Ngo Nam (Samuel) · HKUST Undergraduate">
+  <meta property="og:description" content="An undergraduate at HKUST exploring cryptography, algorithm design, and machine learning.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/manrope-latin-variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <noscript>
+    <style>
+      @media (max-width: 980px) {
+        .site-header__inner { flex-wrap: wrap; padding-block: .85rem; }
+        .site-nav { width: 100%; order: 3; }
+        .site-nav__list { flex-wrap: wrap; gap: .25rem 1.2rem; padding-bottom: .2rem; }
+        .site-nav__link { padding: .3rem .05rem; font-size: .7rem; }
+      }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon sprite -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="i-spark" viewBox="0 0 24 24">
+        <path d="M12 1.8c.6 5.8 4.4 9.6 10.2 10.2C16.4 12.6 12.6 16.4 12 22.2 11.4 16.4 7.6 12.6 1.8 12 7.6 11.4 11.4 7.6 12 1.8Z" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 4.5v15m0 0 6-6m-6 6-6-6"/>
+        </g>
+      </symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 19.5v-15m0 0-6 6m6-6 6 6"/>
+        </g>
+      </symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7 17 17 7M9 7h8v8"/>
+        </g>
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3.25" y="5.25" width="17.5" height="13.5" rx="2.5"/>
+          <path d="m4.2 7 7.8 6 7.8-6"/>
+        </g>
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M13.2 3.5H7.2a2.2 2.2 0 0 0-2.2 2.2v12.6a2.2 2.2 0 0 0 2.2 2.2h9.6a2.2 2.2 0 0 0 2.2-2.2V9.1l-5.8-5.6Z"/>
+          <path d="M13.2 3.5v5.6h5.8M8.4 13.2h7.2M8.4 16.6h4.8"/>
+        </g>
+      </symbol>
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.55v-1.9c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.71.08-.71 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.23-1.28-5.23-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.04 11.04 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.4-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.55C20.21 21.39 23.5 17.08 23.5 12 23.5 5.65 18.35.5 12 .5Z"/>
+      </symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="8.5" y="8.5" width="11" height="11" rx="2.5"/>
+          <path d="M15.5 8.5V6.8a2.3 2.3 0 0 0-2.3-2.3H6.8a2.3 2.3 0 0 0-2.3 2.3v6.4a2.3 2.3 0 0 0 2.3 2.3h1.7"/>
+        </g>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="m5 12.5 4.3 4.2L19 6.8"/>
+        </g>
+      </symbol>
+      <symbol id="i-lock" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="5" y="10" width="14" height="10" rx="2.6"/>
+          <path d="M8 10V7.5a4 4 0 0 1 8 0V10M12 14.2v2.1"/>
+        </g>
+      </symbol>
+      <symbol id="i-algorithm" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2.8" y="4.3" width="7" height="5" rx="1.8"/>
+          <rect x="14.2" y="4.3" width="7" height="5" rx="1.8"/>
+          <rect x="8.5" y="14.5" width="7" height="5" rx="1.8"/>
+          <path d="M6.3 9.3v1.8c0 1.5 1.2 2.7 2.7 2.7h1.5M17.7 9.3v1.8c0 1.5-1.2 2.7-2.7 2.7h-1.5"/>
+        </g>
+      </symbol>
+      <symbol id="i-network" viewBox="0 0 24 24">
+        <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="5.2" cy="12" r="2"/>
+          <circle cx="12" cy="5.4" r="2"/>
+          <circle cx="12" cy="18.6" r="2"/>
+          <circle cx="18.8" cy="12" r="2"/>
+          <path d="m6.9 11 3.3-3.3M6.9 13l3.3 3.3M13.8 7l3.3 3.3M13.8 17l3.3-3.3"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="site-header" data-header>
+    <div class="shell site-header__inner">
+      <a class="brand" href="#top" aria-label="MAK Ngo Nam (Samuel) — back to top">
+        <svg class="brand__mark" viewBox="0 0 44 44" aria-hidden="true" focusable="false">
+          <circle cx="22" cy="22" r="19.5" fill="none" stroke="currentColor" stroke-width="1"/>
+          <circle cx="22" cy="22" r="15.5" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="1 4" opacity=".55"/>
+          <path d="M22 7c1.1 8.8 6.2 13.9 15 15-8.8 1.1-13.9 6.2-15 15-1.1-8.8-6.2-13.9-15-15 8.8-1.1 13.9-6.2 15-15Z" fill="currentColor"/>
+          <circle cx="22" cy="22" r="2.8" fill="#fffdfd"/>
+        </svg>
+        <span class="brand__name">MAK Ngo Nam <span class="brand__alt">(Samuel)</span></span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation">
+        <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+
+      <nav class="site-nav" id="primary-navigation" aria-label="Primary navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="#top" aria-current="location">Home</a></li>
+          <li><a class="site-nav__link" href="#about">About</a></li>
+          <li><a class="site-nav__link" href="#academics">Academics</a></li>
+          <li><a class="site-nav__link" href="#research">Research</a></li>
+          <li><a class="site-nav__link" href="#honours">Honors</a></li>
+          <li><a class="site-nav__link" href="#experience">Experience</a></li>
+          <li><a class="site-nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="top" aria-labelledby="hero-heading">
+      <div class="hero__ambient" aria-hidden="true">
+        <span class="hero__orb hero__orb--rose"></span>
+        <span class="hero__orb hero__orb--lilac"></span>
+      </div>
+
+      <div class="shell hero__layout">
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow">
+            <svg class="eyebrow__icon" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            HKUST · Data Science &amp; Technology
+          </p>
+          <h1 class="hero__title" id="hero-heading">
+            <span class="hero__greet">Hello, I’m</span>
+            <span class="hero__name">MAK Ngo Nam <em>(Samuel)</em></span>
+          </h1>
+          <p class="hero__lead">
+            An undergraduate at The Hong Kong University of Science and Technology, exploring cryptography, algorithm design, and machine learning — and planning to add computer science as an additional major.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="#research">
+              Explore research
+              <svg aria-hidden="true" focusable="false"><use href="#i-arrow-down"></use></svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">
+              Get in touch
+              <svg aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__art">
+          <div class="halo" aria-hidden="true">
+            <span class="halo__glow"></span>
+            <span class="halo__rays"></span>
+            <span class="halo__ring halo__ring--outer"></span>
+            <span class="halo__ring halo__ring--dotted"></span>
+            <svg class="halo__spark halo__spark--a"><use href="#i-spark"></use></svg>
+            <svg class="halo__spark halo__spark--b"><use href="#i-spark"></use></svg>
+          </div>
+
+          <figure class="portrait">
+            <img class="portrait__img" src="assets/avatar-samuel.webp" width="1000" height="1000" alt="Illustrated portrait of MAK Ngo Nam (Samuel)" fetchpriority="high" decoding="async">
+          </figure>
+
+          <span class="petal petal--1" aria-hidden="true"></span>
+          <span class="petal petal--2" aria-hidden="true"></span>
+          <span class="petal petal--3" aria-hidden="true"></span>
+          <span class="petal petal--4" aria-hidden="true"></span>
+        </div>
+
+        <ul class="hero__stats" role="list" aria-label="At a glance">
+          <li class="stat">
+            <span class="stat__value">3.85</span>
+            <span class="stat__label">Current <abbr title="Cumulative Grade Average">CGA</abbr> <span class="stat__den">/ 4.30</span></span>
+          </li>
+          <li class="stat">
+            <span class="stat__value">4.00</span>
+            <span class="stat__label"><abbr class="stat__lower" title="Major Cumulative Grade Average">mCGA</abbr> <span class="stat__den">/ 4.30</span></span>
+          </li>
+          <li class="stat">
+            <span class="stat__value">2</span>
+            <span class="stat__label">Dean’s List semesters</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============================== ABOUT ============================== -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="shell about__grid">
+        <header class="about__head reveal">
+          <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> 01 · About</p>
+          <h2 class="section-title" id="about-heading">A little <em>about</em> me.</h2>
+          <span class="ornament-line" aria-hidden="true"><span></span><svg><use href="#i-spark"></use></svg><span></span></span>
+        </header>
+
+        <div class="about__body">
+          <p class="about__lead reveal">
+            I’m MAK Ngo Nam (Samuel), an undergraduate at The Hong Kong University of Science and Technology. My curiosity lives where mathematics meets computation — how to make it secure, how to make it efficient, and how to help it learn.
+          </p>
+          <div class="about__copy reveal" style="--reveal-delay: 90ms">
+            <p>
+              I’m studying Data Science and Technology (2025–2029) and planning to add Computer Science as an additional major. Alongside my studies, I serve as a Peer Mentor in the School of Science at HKUST (2026). This site is a small window into what I’m learning and building.
+            </p>
+          </div>
+
+          <div class="about__actions reveal" style="--reveal-delay: 130ms">
+            <a class="btn btn--ghost about__cv-link" href="cv/MAK_Ngo_Nam_Samuel_CV.pdf" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true" focusable="false"><use href="#i-file"></use></svg>
+              View CV (PDF)
+              <span class="sr-only"> (opens in a new tab)</span>
+              <svg class="btn__external" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg>
+            </a>
+          </div>
+
+          <dl class="about__facts reveal" style="--reveal-delay: 150ms">
+            <div class="fact">
+              <dt>Currently</dt>
+              <dd>Undergraduate, HKUST · 2025–2029</dd>
+            </div>
+            <div class="fact">
+              <dt>Major</dt>
+              <dd>Data Science and Technology (DSCT)</dd>
+            </div>
+            <div class="fact">
+              <dt>Planning to add</dt>
+              <dd>Computer Science (COSC) as an additional major</dd>
+            </div>
+            <div class="fact">
+              <dt>Research focus</dt>
+              <dd>Cryptography · Algorithm design · Machine learning</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== ACADEMICS ============================== -->
+    <section class="section academics" id="academics" aria-labelledby="academics-heading">
+      <div class="shell">
+        <div class="academics__intro">
+          <header class="academics__intro-copy reveal">
+            <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> 02 · Academics</p>
+            <h2 class="section-title" id="academics-heading">The shape of my <em>studies.</em></h2>
+            <p class="section-lede">
+              A semester-by-semester view of my degree plan at HKUST — from foundational mathematics and programming to upper-level work in cryptography, algorithms, and machine learning.
+            </p>
+          </header>
+
+          <aside class="standing reveal" aria-label="Current academic standing">
+            <svg class="standing__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            <p class="standing__title">Current standing</p>
+            <div class="standing__row">
+              <div class="standing__item">
+                <p class="standing__value">3.85 <span>/ 4.30</span></p>
+                <p class="standing__label">Current CGA</p>
+              </div>
+              <div class="standing__item">
+                <p class="standing__value">4.00 <span>/ 4.30</span></p>
+                <p class="standing__label">mCGA</p>
+              </div>
+            </div>
+            <p class="standing__defs">CGA — Cumulative Grade Average · mCGA — Major Cumulative Grade Average</p>
+          </aside>
+        </div>
+
+
+        <!-- APLUS_START -->
+        <div class="aplus-band reveal" role="group" aria-labelledby="aplus-heading" data-aplus-band>
+          <div class="aplus-band__head">
+            <p class="aplus-band__label" id="aplus-heading">
+              <svg class="aplus-band__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+              A+ highlights
+            </p>
+            <button class="aplus-toggle" type="button" aria-pressed="false" data-aplus-toggle>
+              <span data-aplus-toggle-label>Pause</span><span class="sr-only"> A+ highlights scrolling</span>
+            </button>
+          </div>
+          <div class="aplus-band__viewport">
+            <div class="aplus-track">
+          <ul class="aplus-list" role="list">
+            <li class="aplus-item">
+              <span class="aplus-item__code">COMP 2711</span>
+              <span class="aplus-item__title">Discrete Mathematical Tools for Computer Science</span>
+              <span class="aplus-item__grade">A+</span>
+              <span class="sr-only">, Fall 2025</span>
+              <svg class="aplus-item__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            </li>
+            <li class="aplus-item">
+              <span class="aplus-item__code">COMP 1023</span>
+              <span class="aplus-item__title">Introduction to Python Programming</span>
+              <span class="aplus-item__grade">A+</span>
+              <span class="sr-only">, Spring 2026</span>
+              <svg class="aplus-item__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            </li>
+            <li class="aplus-item">
+              <span class="aplus-item__code">ELEC 1200</span>
+              <span class="aplus-item__title">A System View of Communications: from Signals to Packets</span>
+              <span class="aplus-item__grade">A+</span>
+              <span class="sr-only">, Spring 2026</span>
+              <svg class="aplus-item__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            </li>
+            <li class="aplus-item">
+              <span class="aplus-item__code">MATH 2001</span>
+              <span class="aplus-item__title">Foundation of Mathematics</span>
+              <span class="aplus-item__grade">A+</span>
+              <span class="sr-only">, Fall 2026</span>
+              <svg class="aplus-item__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            </li>
+            <li class="aplus-item">
+              <span class="aplus-item__code">MATH 2421</span>
+              <span class="aplus-item__title">Probability</span>
+              <span class="aplus-item__grade">A+</span>
+              <span class="sr-only">, Fall 2026</span>
+              <svg class="aplus-item__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            </li>
+          </ul>
+          <ul class="aplus-list aplus-list--clone" aria-hidden="true">
+            <li class="aplus-item">
+              <span class="aplus-item__code">COMP 2711</span>
+              <span class="aplus-item__title">Discrete Mathematical Tools for Computer Science</span>
+              <span class="aplus-item__grade">A+</span>
+              <span class="sr-only">, Fall 2025</span>
+              <svg class="aplus-item__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            </li>
+            <li class="aplus-item">
+              <span class="aplus-item__code">COMP 1023</span>
+              <span class="aplus-item__title">Introduction to Python Programming</span>
+              <span class="aplus-item__grade">A+</span>
+              <span class="sr-only">, Spring 2026</span>
+              <svg class="aplus-item__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            </li>
+            <li class="aplus-item">
+              <span class="aplus-item__code">ELEC 1200</span>
+              <span class="aplus-item__title">A System View of Communications: from Signals to Packets</span>
+              <span class="aplus-item__grade">A+</span>
+              <span class="sr-only">, Spring 2026</span>
+              <svg class="aplus-item__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            </li>
+            <li class="aplus-item">
+              <span class="aplus-item__code">MATH 2001</span>
+              <span class="aplus-item__title">Foundation of Mathematics</span>
+              <span class="aplus-item__grade">A+</span>
+              <span class="sr-only">, Fall 2026</span>
+              <svg class="aplus-item__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            </li>
+            <li class="aplus-item">
+              <span class="aplus-item__code">MATH 2421</span>
+              <span class="aplus-item__title">Probability</span>
+              <span class="aplus-item__grade">A+</span>
+              <span class="sr-only">, Fall 2026</span>
+              <svg class="aplus-item__spark" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+            </li>
+          </ul>
+            </div>
+          </div>
+        </div>
+        <!-- APLUS_END -->
+
+        <!-- STUDY_PLAN_START -->
+        <div class="plan">
+
+          <section class="plan-year" aria-labelledby="plan-year-1">
+            <header class="plan-year__head reveal">
+              <h3 class="plan-year__title" id="plan-year-1">Year 1 <span class="plan-year__dates">2025–26</span></h3>
+              <span class="plan-year__rule" aria-hidden="true"></span>
+            </header>
+            <div class="plan-year__terms">
+              <article class="term reveal" aria-labelledby="term-2025-fall">
+                <header class="term__head">
+                  <h4 class="term__name" id="term-2025-fall">Fall 2025</h4>
+                  <p class="term__credits">17 credits</p>
+                </header>
+                <ul class="course-list" role="list">
+                  <li class="course">
+                    <span class="course__code">MATH 1023</span>
+                    <span class="course__title">Honors Calculus I</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">PHYS 1112</span>
+                    <span class="course__title">General Physics I with Calculus</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">CHEM 1011</span>
+                    <span class="course__title">General Chemistry A: Reactions, Thermodynamics, and Reaction Kinetics</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">LANG 1402</span>
+                    <span class="course__title">English for University Studies</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">COMP 2711</span>
+                    <span class="course__title">Discrete Mathematical Tools for Computer Science<a class="course__review" href="https://ust.space/review/COMP2711/view/1ZKm1ratKvjisXk9CK1mrFBysiqKvQlQ" target="_blank" rel="noopener noreferrer" title="USTSPACE review — login required">See my review <span class="course__review-here">here</span> <svg class="course__review-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg><span class="sr-only"> on USTSPACE (login required; opens in a new tab)</span></a></span>
+                    <span class="course__credit">4<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">HMAW 1905A</span>
+                    <span class="course__title">Behavioral Foundations of University Education: Habits, Mindsets, and Wellness</span>
+                    <span class="course__credit">1<span class="sr-only"> credit</span></span>
+                  </li>
+                </ul>
+              </article>
+              <article class="term reveal" aria-labelledby="term-2026-spring" style="--reveal-delay: 80ms">
+                <header class="term__head">
+                  <h4 class="term__name" id="term-2026-spring">Spring 2026</h4>
+                  <p class="term__credits">19 credits</p>
+                </header>
+                <ul class="course-list" role="list">
+                  <li class="course">
+                    <span class="course__code">MATH 1014</span>
+                    <span class="course__title">Calculus II<a class="course__review" href="https://ust.space/review/MATH1014/view/a9XcFynnMQY8mE0qbCQVAUzU73hJmq6j" target="_blank" rel="noopener noreferrer" title="USTSPACE review — login required">See my review <span class="course__review-here">here</span> <svg class="course__review-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg><span class="sr-only"> on USTSPACE (login required; opens in a new tab)</span></a></span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">MATH 2023</span>
+                    <span class="course__title">Multivariable Calculus<a class="course__review" href="https://ust.space/review/MATH2023/view/s8kPPlVLtgECtjhQqenYEWotfnVmLAzc" target="_blank" rel="noopener noreferrer" title="USTSPACE review — login required">See my review <span class="course__review-here">here</span> <svg class="course__review-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg><span class="sr-only"> on USTSPACE (login required; opens in a new tab)</span></a></span>
+                    <span class="course__credit">4<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">COMP 1023</span>
+                    <span class="course__title">Introduction to Python Programming<a class="course__review" href="https://ust.space/review/COMP1023/view/V8eV06mf7V09HMpwp2jJ3qi1sRahQ8xi" target="_blank" rel="noopener noreferrer" title="USTSPACE review — login required">See my review <span class="course__review-here">here</span> <svg class="course__review-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg><span class="sr-only"> on USTSPACE (login required; opens in a new tab)</span></a></span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">ELEC 1200</span>
+                    <span class="course__title">A System View of Communications: from Signals to Packets<a class="course__review" href="https://ust.space/review/ELEC1200/view/LKzuYLHFjQEqupRPWZkODNMAlkeUrzgh" target="_blank" rel="noopener noreferrer" title="USTSPACE review — login required">See my review <span class="course__review-here">here</span> <svg class="course__review-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg><span class="sr-only"> on USTSPACE (login required; opens in a new tab)</span></a></span>
+                    <span class="course__credit">4<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">LANG 1409</span>
+                    <span class="course__title">Academic English for Science Studies</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">HMAW 1905A</span>
+                    <span class="course__title">Behavioral Foundations of University Education: Habits, Mindsets, and Wellness</span>
+                    <span class="course__credit">2<span class="sr-only"> credits</span></span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </section>
+
+          <section class="plan-year" aria-labelledby="plan-year-2">
+            <header class="plan-year__head reveal">
+              <h3 class="plan-year__title" id="plan-year-2">Year 2 <span class="plan-year__dates">2026–27</span></h3>
+              <span class="plan-year__rule" aria-hidden="true"></span>
+            </header>
+            <div class="plan-year__terms">
+              <article class="term reveal" aria-labelledby="term-2026-fall">
+                <header class="term__head">
+                  <h4 class="term__name" id="term-2026-fall">Fall 2026</h4>
+                  <p class="term__credits">19 credits</p>
+                </header>
+                <ul class="course-list" role="list">
+                  <li class="course">
+                    <span class="course__code">MATH 2121</span>
+                    <span class="course__title">Linear Algebra</span>
+                    <span class="course__credit">4<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">MATH 2411</span>
+                    <span class="course__title">Applied Statistics</span>
+                    <span class="course__credit">4<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">MATH 2001</span>
+                    <span class="course__title">Foundation of Mathematics<a class="course__review" href="https://ust.space/review/MATH2001/view/spK17OqrRCLcdYCCjLCdRO3ve7xjVJru" target="_blank" rel="noopener noreferrer" title="USTSPACE review — login required">See my review <span class="course__review-here">here</span> <svg class="course__review-arrow" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg><span class="sr-only"> on USTSPACE (login required; opens in a new tab)</span></a></span>
+                    <span class="course__credit">2<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">COMP 2012H</span>
+                    <span class="course__title">Honors Object-Oriented Programming and Data Structures</span>
+                    <span class="course__credit">5<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">MATH 2421</span>
+                    <span class="course__title">Probability</span>
+                    <span class="course__credit">4<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--audit">
+                    <span class="course__code">MATH 2131</span>
+                    <span class="course__title">Honors in Linear and Abstract Algebra I</span>
+                    <span class="course__credit course__credit--audit" title="Audited course — not counted toward the credit total">Audit<span class="sr-only"> (0 credits)</span></span>
+                  </li>
+                </ul>
+                <p class="term__note">MATH 2131 is audited and is not counted toward the credit total.</p>
+              </article>
+              <article class="term reveal" aria-labelledby="term-2027-spring" style="--reveal-delay: 80ms">
+                <header class="term__head">
+                  <h4 class="term__name" id="term-2027-spring">Spring 2027</h4>
+                  <p class="term__credits">21 credits</p>
+                </header>
+                <ul class="course-list" role="list">
+                  <li class="course">
+                    <span class="course__code">COMP 5631</span>
+                    <span class="course__title">Cryptography and Security</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">MATH 3322</span>
+                    <span class="course__title">Matrix Computation</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">COMP 2211</span>
+                    <span class="course__title">Introduction to Artificial Intelligence</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">COMP 2611</span>
+                    <span class="course__title">Computer Organization</span>
+                    <span class="course__credit">4<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">COMP 3711H</span>
+                    <span class="course__title">Honors Design and Analysis of Algorithms</span>
+                    <span class="course__credit">4<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">HUMA 2104</span>
+                    <span class="course__title">Music Theory I: Introduction to Tonal Music</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">UROP 1100</span>
+                    <span class="course__title">Undergraduate Research Opportunities Series 1</span>
+                    <span class="course__credit">1<span class="sr-only"> credit</span></span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+            <div class="plan-year__extras">
+              <p class="plan-year__extras-title">Additional terms</p>
+              <div class="plan-year__terms plan-year__terms--extras">
+                <article class="term reveal" aria-labelledby="term-2026-winter">
+                  <header class="term__head">
+                    <h4 class="term__name" id="term-2026-winter">Winter 2026</h4>
+                    <p class="term__credits">3 credits</p>
+                  </header>
+                  <ul class="course-list" role="list">
+                    <li class="course">
+                      <span class="course__code">ISOM 1700</span>
+                      <span class="course__title">Critical Issues in Business Operations</span>
+                      <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                    </li>
+                  </ul>
+                </article>
+                <article class="term reveal" aria-labelledby="term-2027-summer" style="--reveal-delay: 80ms">
+                  <header class="term__head">
+                    <h4 class="term__name" id="term-2027-summer">Summer 2027</h4>
+                    <p class="term__credits">1 credit</p>
+                  </header>
+                  <ul class="course-list" role="list">
+                    <li class="course">
+                      <span class="course__code">UROP 2100</span>
+                      <span class="course__title">Undergraduate Research Opportunities Series 2</span>
+                      <span class="course__credit">1<span class="sr-only"> credit</span></span>
+                    </li>
+                  </ul>
+                </article>
+              </div>
+            </div>
+          </section>
+
+          <section class="plan-year" aria-labelledby="plan-year-3">
+            <header class="plan-year__head reveal">
+              <h3 class="plan-year__title" id="plan-year-3">Year 3 <span class="plan-year__dates">2027–28</span></h3>
+              <span class="plan-year__rule" aria-hidden="true"></span>
+            </header>
+            <div class="plan-year__terms">
+              <article class="term reveal term--exchange" aria-labelledby="term-2027-fall">
+                <header class="term__head">
+                  <h4 class="term__name" id="term-2027-fall">Fall 2027 <span class="term__tag">(exchange)</span></h4>
+                  <p class="term__credits">16 credits</p>
+                </header>
+                <ul class="course-list" role="list">
+                  <li class="course">
+                    <span class="course__code">MATH 3332</span>
+                    <span class="course__title">Data Analytic Tools</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">MATH 3428</span>
+                    <span class="course__title">Statistical Computing</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">COMP 3111</span>
+                    <span class="course__title">Software Engineering</span>
+                    <span class="course__credit">4<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">COMP 3511</span>
+                    <span class="course__title">Operating Systems</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--placeholder">
+                    <span class="course__code course__code--none" aria-hidden="true">—</span>
+                    <span class="course__title">Common Core (H)</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                </ul>
+              </article>
+              <article class="term reveal" aria-labelledby="term-2028-spring" style="--reveal-delay: 80ms">
+                <header class="term__head">
+                  <h4 class="term__name" id="term-2028-spring">Spring 2028</h4>
+                  <p class="term__credits">16 credits</p>
+                </header>
+                <ul class="course-list" role="list">
+                  <li class="course">
+                    <span class="course__code">MATH 3424</span>
+                    <span class="course__title">Regression Analysis</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">COMP 4211</span>
+                    <span class="course__title">Machine Learning</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">COMP 4471</span>
+                    <span class="course__title">Deep Learning in Computer Vision</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--placeholder">
+                    <span class="course__code course__code--none" aria-hidden="true">—</span>
+                    <span class="course__title">Common Core (C-common)</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--placeholder">
+                    <span class="course__code course__code--none" aria-hidden="true">—</span>
+                    <span class="course__title">Common Core (SA)</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course">
+                    <span class="course__code">UROP 3100</span>
+                    <span class="course__title">Undergraduate Research Opportunities Series 3</span>
+                    <span class="course__credit">1<span class="sr-only"> credit</span></span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </section>
+
+          <section class="plan-year" aria-labelledby="plan-year-4">
+            <header class="plan-year__head reveal">
+              <h3 class="plan-year__title" id="plan-year-4">Year 4 <span class="plan-year__dates">2028–29</span></h3>
+              <span class="plan-year__rule" aria-hidden="true"></span>
+            </header>
+            <div class="plan-year__terms">
+              <article class="term reveal" aria-labelledby="term-2028-fall">
+                <header class="term__head">
+                  <h4 class="term__name" id="term-2028-fall">Fall 2028</h4>
+                  <p class="term__credits">15 credits</p>
+                </header>
+                <ul class="course-list" role="list">
+                  <li class="course">
+                    <span class="course__code">COMP 4981</span>
+                    <span class="course__title">Final Year Project</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--placeholder">
+                    <span class="course__code">COMP 5XXX</span>
+                    <span class="course__title course__title--tbd">To be selected</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--placeholder">
+                    <span class="course__code course__code--none" aria-hidden="true">—</span>
+                    <span class="course__title">Common Core (SUS)</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--placeholder">
+                    <span class="course__code course__code--none" aria-hidden="true">—</span>
+                    <span class="course__title">Free Elective <span class="course__title--tbd">· To be selected</span></span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--placeholder">
+                    <span class="course__code course__code--none" aria-hidden="true">—</span>
+                    <span class="course__title">Free Elective <span class="course__title--tbd">· To be selected</span></span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                </ul>
+              </article>
+              <article class="term reveal" aria-labelledby="term-2029-spring" style="--reveal-delay: 80ms">
+                <header class="term__head">
+                  <h4 class="term__name" id="term-2029-spring">Spring 2029</h4>
+                  <p class="term__credits">12 credits</p>
+                </header>
+                <ul class="course-list" role="list">
+                  <li class="course">
+                    <span class="course__code">COMP 4981</span>
+                    <span class="course__title">Final Year Project</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--placeholder">
+                    <span class="course__code">COMP 5XXX</span>
+                    <span class="course__title course__title--tbd">To be selected</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--placeholder">
+                    <span class="course__code">CTDL XXXX</span>
+                    <span class="course__title course__title--tbd">To be selected</span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                  <li class="course course--placeholder">
+                    <span class="course__code course__code--none" aria-hidden="true">—</span>
+                    <span class="course__title">Free Elective <span class="course__title--tbd">· To be selected</span></span>
+                    <span class="course__credit">3<span class="sr-only"> credits</span></span>
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <p class="academics__foot reveal">
+          Course titles and credit values follow HKUST’s <a href="https://prog-crs.hkust.edu.hk/ugcourse/2026-27/" target="_blank" rel="noopener noreferrer">Undergraduate Course Catalog</a> and Class Schedule &amp; Quota. Future terms reflect my current plan and may change. Course reviews link to USTSPACE and require a login.
+        </p>
+        <!-- STUDY_PLAN_END -->
+      </div>
+    </section>
+
+    <!-- ============================== COURSEWORK & SKILLS ============================== -->
+    <section class="section coursework" id="coursework" aria-labelledby="coursework-heading">
+      <div class="shell coursework__grid">
+        <header class="about__head reveal">
+          <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> 03 · Coursework &amp; Skills</p>
+          <h2 class="section-title" id="coursework-heading">What I’m <em>building on.</em></h2>
+          <span class="ornament-line" aria-hidden="true"><span></span><svg><use href="#i-spark"></use></svg><span></span></span>
+        </header>
+
+        <div class="coursework__body">
+          <section class="coursework-block reveal" aria-labelledby="honours-coursework-heading">
+            <div class="coursework-block__head">
+              <h3 class="coursework-block__title" id="honours-coursework-heading">Selected Honors Coursework</h3>
+              <p class="coursework-block__meta">Through Fall 2026</p>
+            </div>
+
+            <ul class="honours-coursework" role="list">
+              <li class="honours-coursework__item">
+                <span class="honours-coursework__code">MATH 1023</span>
+                <h4 class="honours-coursework__title">Honors Calculus I</h4>
+                <span class="honours-coursework__term">Fall 2025</span>
+              </li>
+              <li class="honours-coursework__item">
+                <span class="honours-coursework__code">COMP 2012H</span>
+                <h4 class="honours-coursework__title">Honors Object-Oriented Programming and Data Structures</h4>
+                <span class="honours-coursework__term">Fall 2026</span>
+              </li>
+              <li class="honours-coursework__item">
+                <span class="honours-coursework__code">MATH 2131</span>
+                <h4 class="honours-coursework__title">Honors in Linear and Abstract Algebra I</h4>
+                <span class="honours-coursework__term">Fall 2026</span>
+              </li>
+            </ul>
+          </section>
+
+          <section class="coursework-block reveal" aria-labelledby="skills-heading">
+            <div class="coursework-block__head">
+              <h3 class="coursework-block__title" id="skills-heading">Skills &amp; Languages</h3>
+            </div>
+
+            <div class="skill-panels">
+              <div class="skill-panel">
+                <h4 class="skill-panel__title">Programming &amp; Tools</h4>
+                <ul class="skill-tags" role="list">
+                  <li class="skill-tag">C++</li>
+                  <li class="skill-tag">Python</li>
+                  <li class="skill-tag">LaTeX</li>
+                </ul>
+              </div>
+
+              <div class="skill-panel">
+                <h4 class="skill-panel__title">Languages</h4>
+                <ul class="language-list" role="list">
+                  <li class="language-row"><span class="language-row__name">Mandarin</span><span class="language-row__level">Native</span></li>
+                  <li class="language-row"><span class="language-row__name">Cantonese</span><span class="language-row__level">Native</span></li>
+                  <li class="language-row"><span class="language-row__name">English</span><span class="language-row__level">Fluent</span></li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== RESEARCH ============================== -->
+    <section class="section research" id="research" aria-labelledby="research-heading">
+      <div class="shell">
+        <header class="research__head reveal">
+          <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> 04 · Research interests <span class="eyebrow__rule eyebrow__rule--right" aria-hidden="true"></span></p>
+          <h2 class="section-title" id="research-heading">Fields I’m <em>exploring.</em></h2>
+          <p class="section-lede">
+            Three areas currently hold my curiosity. Each offers a different way to think about precision, security, and intelligence in computation.
+          </p>
+        </header>
+
+        <ul class="research__grid" role="list">
+          <li class="interest-card reveal">
+            <div class="interest-card__top">
+              <span class="interest-card__number" aria-hidden="true">01</span>
+              <span class="interest-card__icon" aria-hidden="true">
+                <svg focusable="false"><use href="#i-lock"></use></svg>
+              </span>
+            </div>
+            <h3>Cryptography</h3>
+            <p>The mathematics of secure communication — from the foundations of encryption to the protocols that protect information.</p>
+          </li>
+
+          <li class="interest-card reveal" style="--reveal-delay: 100ms">
+            <div class="interest-card__top">
+              <span class="interest-card__number" aria-hidden="true">02</span>
+              <span class="interest-card__icon" aria-hidden="true">
+                <svg focusable="false"><use href="#i-algorithm"></use></svg>
+              </span>
+            </div>
+            <h3>Algorithm Design</h3>
+            <p>The craft of turning hard problems into clean, efficient methods — and understanding why they work.</p>
+          </li>
+
+          <li class="interest-card reveal" style="--reveal-delay: 200ms">
+            <div class="interest-card__top">
+              <span class="interest-card__number" aria-hidden="true">03</span>
+              <span class="interest-card__icon" aria-hidden="true">
+                <svg focusable="false"><use href="#i-network"></use></svg>
+              </span>
+            </div>
+            <h3>Machine Learning</h3>
+            <p>Systems that learn from data — and the ideas that help us understand when they generalize.</p>
+          </li>
+        </ul>
+
+        <p class="research__note reveal">Further reading, notes, and projects will be added as they take shape.</p>
+      </div>
+    </section>
+
+    <!-- ============================== HONORS ============================== -->
+    <section class="section honours" id="honours" aria-labelledby="honours-heading">
+      <div class="shell honours__grid">
+        <header class="about__head reveal">
+          <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> 05 · Honors &amp; Awards</p>
+          <h2 class="section-title" id="honours-heading">A few <em>milestones.</em></h2>
+          <span class="ornament-line" aria-hidden="true"><span></span><svg><use href="#i-spark"></use></svg><span></span></span>
+        </header>
+
+        <ol class="timeline" role="list">
+          <li class="timeline__item reveal">
+            <p class="timeline__date">Fall 2025 · Spring 2026</p>
+            <h3 class="timeline__title">Dean’s List</h3>
+            <p class="timeline__org">HKUST</p>
+            <p class="timeline__desc">Recognized for academic achievement in Fall 2025 and Spring 2026.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== EXPERIENCE ============================== -->
+    <section class="section experience" id="experience" aria-labelledby="experience-heading">
+      <div class="shell experience__grid">
+        <header class="about__head reveal">
+          <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> 06 · Experience</p>
+          <h2 class="section-title" id="experience-heading">Beyond the <em>classroom.</em></h2>
+          <span class="ornament-line" aria-hidden="true"><span></span><svg><use href="#i-spark"></use></svg><span></span></span>
+        </header>
+
+        <ol class="timeline" role="list">
+          <li class="timeline__item reveal">
+            <p class="timeline__date">2026</p>
+            <h3 class="timeline__title">Peer Mentor</h3>
+            <p class="timeline__org">School of Science · HKUST</p>
+            <p class="timeline__desc">Supporting fellow students in the HKUST School of Science as a peer mentor.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================== OFF THE CLOCK ============================== -->
+    <section class="section outside" id="hobbies" aria-labelledby="outside-heading">
+      <div class="shell">
+        <header class="outside__head reveal">
+          <p class="eyebrow"><span class="eyebrow__rule" aria-hidden="true"></span> 07 · Hobbies &amp; Interests <span class="eyebrow__rule eyebrow__rule--right" aria-hidden="true"></span></p>
+          <h2 class="section-title" id="outside-heading">Off the <em>clock.</em></h2>
+          <p class="section-lede">
+            Away from problem sets, I’m usually at the piano — with a little table tennis and rhythm games in between.
+          </p>
+        </header>
+
+        <div class="outside__grid">
+          <article class="hobby hobby--piano reveal" aria-labelledby="piano-title">
+            <div class="hobby__body">
+              <p class="hobby__label">01 · Piano</p>
+              <h3 class="hobby__title" id="piano-title">At the <em>piano.</em></h3>
+              <p class="hobby__text">
+                I have passed <abbr title="Associated Board of the Royal Schools of Music">ABRSM</abbr> Grade 8 in piano and ABRSM Grade 5 in music theory.
+              </p>
+              <dl class="piano-credentials">
+                <div class="piano-credential">
+                  <dt>ABRSM · Piano</dt>
+                  <dd>Grade 8</dd>
+                </div>
+                <div class="piano-credential">
+                  <dt>ABRSM · Music Theory</dt>
+                  <dd>Grade 5</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="piano-keys" aria-hidden="true">
+              <svg class="piano-keys__svg" viewBox="0 0 700 72" preserveAspectRatio="none" focusable="false">
+                <defs>
+                  <pattern id="piano-keys-unit" width="140" height="72" patternUnits="userSpaceOnUse">
+                    <rect width="140" height="72" fill="#fffdfd"/>
+                    <path d="M0 0V72M20 0V72M40 0V72M60 0V72M80 0V72M100 0V72M120 0V72M140 0V72" fill="none" stroke="#e4d4dd" stroke-width="1"/>
+                    <g fill="#7b6f84" opacity=".82">
+                      <rect x="14" y="0" width="12" height="42" rx="2"/>
+                      <rect x="34" y="0" width="12" height="42" rx="2"/>
+                      <rect x="74" y="0" width="12" height="42" rx="2"/>
+                      <rect x="94" y="0" width="12" height="42" rx="2"/>
+                      <rect x="114" y="0" width="12" height="42" rx="2"/>
+                    </g>
+                  </pattern>
+                </defs>
+                <rect width="700" height="72" fill="url(#piano-keys-unit)"/>
+              </svg>
+            </div>
+          </article>
+
+          <div class="outside__side">
+            <article class="hobby hobby--mini reveal" style="--reveal-delay: 100ms">
+              <div class="hobby__mini-top">
+                <span class="hobby__number" aria-hidden="true">02</span>
+                <svg class="hobby__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12.4 3.6c3.2 0 5.8 2.6 5.8 5.8s-2.6 5.8-5.8 5.8-5.8-2.6-5.8-5.8 2.6-5.8 5.8-5.8Z"/>
+                    <path d="m16 13.5 4.8 4.8"/>
+                    <circle cx="20.2" cy="5.5" r="1.6"/>
+                  </g>
+                </svg>
+              </div>
+              <h3 class="hobby__mini-title">Table Tennis</h3>
+            </article>
+
+            <article class="hobby hobby--mini reveal" style="--reveal-delay: 170ms">
+              <div class="hobby__mini-top">
+                <span class="hobby__number" aria-hidden="true">03</span>
+                <svg class="hobby__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8.5 18V6.3l7.8-2v11.4"/>
+                    <ellipse cx="6.1" cy="18" rx="2.4" ry="1.75" transform="rotate(-18 6.1 18)"/>
+                    <ellipse cx="13.9" cy="15.7" rx="2.4" ry="1.75" transform="rotate(-18 13.9 15.7)"/>
+                  </g>
+                </svg>
+              </div>
+              <h3 class="hobby__mini-title">Rhythm Games</h3>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="shell">
+        <div class="contact__card reveal">
+          <div class="contact__ornament" aria-hidden="true">
+            <span class="contact__ring contact__ring--outer"></span>
+            <span class="contact__ring contact__ring--inner"></span>
+            <svg class="contact__spark"><use href="#i-spark"></use></svg>
+          </div>
+
+          <div class="contact__content">
+            <p class="eyebrow eyebrow--center"><span class="eyebrow__rule" aria-hidden="true"></span> 08 · Contact <span class="eyebrow__rule eyebrow__rule--right" aria-hidden="true"></span></p>
+            <h2 class="section-title" id="contact-heading">Let’s <em>connect.</em></h2>
+            <p class="section-lede contact__lede">
+              For questions, ideas, or a friendly hello, email is the best way to reach me.
+            </p>
+
+            <div class="contact__actions">
+              <a class="btn btn--primary" href="mailto:baiyue217gu@gmail.com">
+                <svg aria-hidden="true" focusable="false"><use href="#i-mail"></use></svg>
+                baiyue217gu@gmail.com
+              </a>
+              <button class="btn btn--ghost copy-button" type="button" data-copy-email="baiyue217gu@gmail.com" aria-label="Copy email address">
+                <svg class="copy-icon copy-icon--copy" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>
+                <svg class="copy-icon copy-icon--check" aria-hidden="true" focusable="false"><use href="#i-check"></use></svg>
+                <span data-copy-label aria-live="polite">Copy email</span>
+              </button>
+              <a class="btn btn--ghost" href="https://github.com/Byyy217" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" focusable="false"><use href="#i-github"></use></svg>
+                GitHub
+                <span class="sr-only"> (opens in a new tab)</span>
+                <svg class="btn__external" aria-hidden="true" focusable="false"><use href="#i-arrow-up-right"></use></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer__inner">
+      <p class="site-footer__name">MAK Ngo Nam (Samuel)</p>
+      <svg class="site-footer__star" aria-hidden="true" focusable="false"><use href="#i-spark"></use></svg>
+      <p class="site-footer__meta">
+        © <span data-year>2026</span>
+        <span class="site-footer__dot" aria-hidden="true">·</span>
+        <a class="site-footer__top" href="#top">Back to top <svg aria-hidden="true" focusable="false"><use href="#i-arrow-up"></use></svg></a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
